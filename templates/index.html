@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Movie Recommendation System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🎬 Movie Recommendation System</h1>
+
+    <div class="search">
+      <input id="movieInput" placeholder="Enter a movie title (e.g., Toy Story)" />
+      <button id="searchBtn">Recommend</button>
+    </div>
+
+    <div id="resultArea" class="card hidden">
+      <p id="matched">Matched Title: <strong id="matchedTitle"></strong></p>
+      <h3>Recommendations</h3>
+      <ul id="recommendations"></ul>
+    </div>
+
+    <div id="message" class="msg"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
